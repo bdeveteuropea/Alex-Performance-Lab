@@ -73,7 +73,7 @@ q('#export').onclick=function(){var blob=new Blob([JSON.stringify({activities:ac
 q('#clear').onclick=async function(){if(!confirm('Effacer toutes les données locales ?'))return;for(var n of ['activities','files','sessions','goals','checks','misc'])await delAll(n);activities=[];sessions=[];goals=[];checks=[];rec={};persist();render();toast('Données effacées')};
 q('#modalbg').onclick=function(e){if(e.target.id==='modalbg')closeModal()};
 function renderBlueprint(){
-fetch('data/project-blueprint.json').then(function(r){if(!r.ok)throw Error('dossier indisponible');return r.json()}).then(function(p){
+fetch('data/project-blueprint.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw Error('dossier indisponible');return r.json()}).then(function(p){
 var a=p.athlete_profile,d=p.data_inventory,h=p.performance_history,app=p.intended_application;
 function rows(items){return items.map(function(x){return '<div class="info-row"><span>'+escape(x[0])+'</span><b>'+escape(x[1])+'</b></div>'}).join('')}
 function list(items){return '<ul>'+items.map(function(x){return '<li>'+escape(x)+'</li>'}).join('')+'</ul>'}
