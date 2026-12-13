@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "title": "Alex Performance Lab — dossier de suivi complet",
+  "public_scope": "Données sportives et de planification personnelle explicitement publiées par Alex pour ce projet. Le dossier ne prétend pas contenir les conversations ou informations non fournies au projet.",
+  "data_inventory": {
+    "source_archives": 24,
+    "period": {
+      "start": "2026-04-26",
+      "end": "2026-12-12"
+    },
+    "fit_records": 80936,
+    "distance_km": 224.088,
+    "recent_block": {
+      "start": "2026-11-24",
+      "end": "2026-12-12",
+      "activities": 21,
+      "distance_km": 163.678,
+      "fit_records": 64524
+    },
+    "trail_2026_11_24": {
+      "distance_km": 44.262,
+      "fragments": 7,
+      "corrected_ascent_m": 2263,
+      "raw_ascent_sum_m": 2328,
+      "moving_time": "7:12:11",
+      "recorded_timer": "7:42:20",
+      "elapsed_span": "9:20:46"
+    },
+    "archive_note": "Les archives FIT d'origine sont conservées dans data/raw. Elles contiennent les mesures et traces disponibles dans les fichiers Garmin.",
+    "known_gaps": [
+      "Aucune activité antérieure au 26 avril 2026 n'est incluse dans les 24 archives actuellement déposées.",
+      "Aucune activité postérieure au 12 décembre 2026 n'était présente lors de la constitution de ce dossier.",
+      "Les séances, ressentis, examens, gardes et horaires jamais transmis sous forme de données ne peuvent pas être reconstruits."
+    ],
+    "hr_policy": {
+      "exclude_from_derived_models": [
+        "2026-04-26",
+        "2026-06-21",
+        "2026-09-13"
+      ],
+      "reason": "Pour le semi de Madrid 2026, le Trail de la Calme 2026 et le semi de Porto 2026, la FC a été enregistrée sans ceinture et Alex l'a déclarée non fiable.",
+      "raw_files_preserved": true
+    }
+  },
+  "athlete_profile": {
+    "name": "Alex",
+    "age_years_at_capture": 22,
+    "height_cm": 170,
+    "weight_kg_latest_reported": 50,
+    "weight_goal_kg": 70,
+    "sports": [
+      "course sur route",
+      "trail"
+    ],
+    "education_and_planning_context": {
+      "study": "Étudiant vétérinaire, Universidad Europea de Madrid, 4e année en 2026–2027.",
+      "recurring_constraints": [
+        "Une matinée de collaboration en chirurgie par semaine.",
+        "Une garde téléphonique par semaine.",
+        "Une garde de week-end environ toutes les cinq semaines."
+      ],
+      "upcoming_blocks": [
+        {
+          "label": "Examens de fin d'année",
+          "date_or_period": "Première semaine de juin 2027",
+          "status": "prévision connue, calendrier détaillé non fourni"
+        },
+        {
+          "label": "Stage d'observation CHV Saint-Martin, Annecy",
+          "date_or_period": "Quatre semaines prévues en juillet 2027",
+          "status": "période exacte à confirmer"
+        },
+        {
+          "label": "Vacances",
+          "date_or_period": "Deux semaines prévues entre fin juillet et début août 2027",
+          "status": "dates exactes non fournies"
+        }
+      ]
+    },
+    "health_and_recovery_context": [
+      "Asthme avec bronchospasme induit par l'effort/allergies.",
+      "Douleur tibiale médiale droite signalée le 8 décembre 2026, en amélioration au 12 décembre 2026.",
+      "Fréquence cardiaque au repos de référence rapportée : 48 bpm sur 7 jours.",
+      "VO2max affichée par l'appareil : 58."
+    ],
+    "devices": {
+      "watch_currently_ordered": "Garmin Forerunner 970, boîtier noir, commandée en décembre 2026.",
+      "previous_watch": "Garmin Venu Sq2.",
+      "heart_rate_strap": "Polar H10."
+    },
+    "equipment_reported": [
+      "ASICS Nimbus 25",
+      "ASICS Superblast 3",
+      "ASICS Metaspeed Edge Tokyo"
+    ],
+    "fueling_and_supplements": {
+      "fueling_note": "Conseil reçu en boutique : environ 40 g de glucides par heure en semi-marathon.",
+      "supplements": [
+        "whey",
+        "créatine depuis le 6 novembre 2026"
+      ],
+      "usual_smoothie": "Lait entier, banane, avoine, lait en poudre, miel, cacao, whey et créatine."
+    },
+    "routines_and_targets": {
+      "usual_breakfast": "Lait et céréales, pain au chocolat tartiné de Nutella (une portion habituelle par jour, selon le suivi partagé).",
+      "training_ambitions": [
+        "10 km en moins de 32 min",
+        "semi-marathon en moins de 1 h 10",
+        "gagner un trail",
+        "terminer un ultra-trail"
+      ]
+    }
+  },
+  "performance_history": {
+    "personal_bests": [
+      {
+        "date": "2025-04-27",
+        "event": "Semi-marathon de Madrid",
+        "result": "1:29:54",
+        "place": "744e scratch, 23e catégorie"
+      },
+      {
+        "date": "2026-03-29",
+        "event": "10 km de Limoges",
+        "result": "37:43",
+        "place": "69e"
+      },
+      {
+        "date": "2026-04-26",
+        "event": "Semi-marathon de Madrid",
+        "result": "1:20:31",
+        "place": "106e scratch, 5e catégorie",
+        "hr_excluded": true
+      },
+      {
+        "date": "2026-05-24",
+        "event": "5 km de Villaviciosa de Odón",
+        "result": "18:46",
+        "place": "Victoire scratch"
+      },
+      {
+        "date": "2026-06-21",
+        "event": "Trail de la Calme, Font-Romeu",
+        "result": "1:49:13",
+        "place": "25e scratch, champion Espoir",
+        "hr_excluded": true
+      },
+      {
+        "date": "2026-09-13",
+        "event": "Semi-marathon de Porto",
+        "result": null,
+        "official_result": "non communiqué",
+        "hr_excluded": true
+      }
+    ],
+    "targets": [
+      {
+        "date": "2027-04-25",
+        "event": "Semi-marathon de Madrid",
+        "target": "1:15:00",
+        "pace_reference": "3:33/km"
+      },
+      {
+        "date_or_period": "été 2027",
+        "event": "Carlit Marathon",
+        "distance_km": 42.5,
+        "ascent_m": 1900,
+        "target": "5 h"
+      }
+    ],
+    "known_race_calendar": [
+      {
+        "date_or_period": "19–20 juin 2027",
+        "event": "Trail à Font-Romeu",
+        "status": "calendrier personnel indiqué, épreuve exacte à confirmer"
+      },
+      {
+        "date_or_period": "été 2027",
+        "event": "Carlit Marathon",
+        "status": "objectif annoncé, date exacte non fournie"
+      }
+    ]
+  },
+  "actual_training_notes": [
+    {
+      "date": "2026-12-01",
+      "workout": "5 × 1000 m, récupération 1 min 30",
+      "actual_rep_paces": [
+        "3:12",
+        "3:12",
+        "3:18",
+        "3:17",
+        "3:22"
+      ],
+      "mean": "3:16/km",
+      "hr_note": "FC ceinture stable sur les répétitions 2 à 5."
+    },
+    {
+      "date": "2026-12-03",
+      "workout": "4 × 9 min au seuil, récupération 2 min 30",
+      "target": "3:33/km",
+      "distance_km": 15.995,
+      "avg_pace": "4:29/km sortie complète",
+      "ascent_m": 291,
+      "avg_hr": 160,
+      "max_hr": 189,
+      "rpe": 7,
+      "reserve": "Un bloc supplémentaire possible."
+    },
+    {
+      "date": "2026-12-05",
+      "workout": "Footing",
+      "distance_km": 8.564,
+      "avg_pace": "5:38/km",
+      "ascent_m": 148,
+      "avg_hr": 138,
+      "max_hr": 164
+    }
+  ],
+  "illustrative_material_from_shared_chat": {
+    "status": "maquette illustrative seulement; ce ne sont ni un programme réellement prescrit ni les mesures réelles de la séance",
+    "demo_week": {
+      "period": "14–20 décembre 2026",
+      "sessions": [
+        {
+          "day": "Lundi",
+          "session": "Repos",
+          "purpose": "Récupération"
+        },
+        {
+          "day": "Mardi",
+          "session": "Fractionné",
+          "purpose": "Séance clé"
+        },
+        {
+          "day": "Mercredi",
+          "session": "Footing",
+          "purpose": "Endurance"
+        },
+        {
+          "day": "Jeudi",
+          "session": "Seuil",
+          "purpose": "Séance clé"
+        },
+        {
+          "day": "Vendredi",
+          "session": "Repos",
+          "purpose": "Récupération"
+        },
+        {
+          "day": "Samedi",
+          "session": "Footing",
+          "purpose": "Endurance"
+        },
+        {
+          "day": "Dimanche",
+          "session": "Sortie longue",
+          "purpose": "Durabilité"
+        }
+      ],
+      "warning": "La conversation précise que cette semaine est une démo et pas le programme réel de reprise."
+    },
+    "demo_threshold_session": {
+      "workout": "Exemple 4 × 9 min au seuil, récupération 2 min 30, cible 3:33/km.",
+      "expected_vs_actual_example": [
+        {
+          "repetition": 1,
+          "target": "3:33/km",
+          "illustrative_result": "3:36/km",
+          "illustrative_hr_bpm": 178
+        },
+        {
+          "repetition": 2,
+          "target": "3:33/km",
+          "illustrative_result": "3:34/km",
+          "illustrative_hr_bpm": 179
+        },
+        {
+          "repetition": 3,
+          "target": "3:33/km",
+          "illustrative_result": "3:40/km",
+          "illustrative_hr_bpm": 181
+        },
+        {
+          "repetition": 4,
+          "target": "3:33/km",
+          "illustrative_result": "3:30/km",
+          "illustrative_hr_bpm": 180
+        }
+      ],
+      "hr_ranges": [
+        "175–179",
+        "177–181",
+        "178–182",
+        "179–183"
+      ],
+      "warning": "Toutes les mesures de ce tableau étaient décrites comme fictives/illustratives; ne pas mélanger avec le vrai FIT du 3 décembre."
+    }
+  },
+  "intended_application": {
+    "modules": [
+      {
+        "name": "Dashboard",
+        "purpose": "Séance du jour, objectifs, forme, charge et progression.",
+        "status": "vue générale disponible, analyses limitées"
+      },
+      {
+        "name": "Training Planner",
+        "purpose": "Calendrier, cours, examens, gardes, vacances et courses.",
+        "status": "calendrier et planification manuelle disponibles; contraintes de vie non synchronisées"
+      },
+      {
+        "name": "Training Log",
+        "purpose": "Historique complet, FIT, ressenti et débriefings.",
+        "status": "historique et import disponibles; nouveaux imports conservés sur l'appareil"
+      },
+      {
+        "name": "Performance Lab",
+        "purpose": "Courbes physiologiques, biomécanique, modèles et prédictions.",
+        "status": "quelques totaux/tendances; modèles individuels non construits ni validés"
+      },
+      {
+        "name": "Recovery & Health",
+        "purpose": "Sommeil, VFC, FC repos, fatigue, douleur et récupération.",
+        "status": "check-ins manuels simples; pas de synchronisation Garmin"
+      },
+      {
+        "name": "Race Center",
+        "purpose": "Préparation, allure, nutrition, profil altimétrique et objectifs.",
+        "status": "résultats et objectifs de base; stratégie détaillée non calculée"
+      },
+      {
+        "name": "Data Center",
+        "purpose": "Données brutes, mesures calculées, fichiers FIT et exports.",
+        "status": "archives téléchargeables et export local; centre de données complet à construire"
+      },
+      {
+        "name": "Athlete Profile",
+        "purpose": "Profil physiologique, records, matériel, poids et historique sportif.",
+        "status": "profil sportif partiel dans le JSON; page de profil complète à construire"
+      }
+    ],
+    "coaching_cycle": [
+      "Prescription avec objectif physiologique, allure, récupération et attendus.",
+      "Réalisation de la séance sur Garmin.",
+      "Import du fichier FIT ou ZIP original.",
+      "Ressenti post-séance rapide : RPE, fatigue, douleur, réserve et commentaire.",
+      "Analyse et débriefing : comparaison du prévu et du réalisé.",
+      "Mise à jour des courbes et des prochaines prescriptions."
+    ],
+    "feedback_fields": [
+      "RPE global",
+      "fatigue musculaire",
+      "douleur",
+      "réserve en fin de séance",
+      "commentaire libre"
+    ],
+    "desired_metrics": [
+      {
+        "domain": "Aérobie",
+        "metrics": [
+          "FC à vitesse standardisée",
+          "vitesse à FC standardisée"
+        ],
+        "status": "à modéliser avec données fiables"
+      },
+      {
+        "domain": "Seuil",
+        "metrics": [
+          "allure au seuil estimée",
+          "durée soutenable"
+        ],
+        "status": "à modéliser"
+      },
+      {
+        "domain": "Performance",
+        "metrics": [
+          "vitesse critique",
+          "D′",
+          "courbe vitesse–durée"
+        ],
+        "status": "à construire et valider"
+      },
+      {
+        "domain": "Cardiaque",
+        "metrics": [
+          "cinétique de FC",
+          "récupération à 30, 60 et 90 s"
+        ],
+        "status": "nécessite des séquences exploitables"
+      },
+      {
+        "domain": "Biomécanique",
+        "metrics": [
+          "cadence",
+          "longueur de pas",
+          "temps de contact au sol si disponible"
+        ],
+        "status": "selon les champs présents dans les FIT"
+      },
+      {
+        "domain": "Durabilité",
+        "metrics": [
+          "dérive cardiaque",
+          "perte d'efficacité avec la durée"
+        ],
+        "status": "à calculer; exclure les trois activités FC non fiables"
+      },
+      {
+        "domain": "Trail",
+        "metrics": [
+          "vitesse ascensionnelle",
+          "efficacité selon la pente"
+        ],
+        "status": "à calculer"
+      },
+      {
+        "domain": "Charge",
+        "metrics": [
+          "volume",
+          "intensité",
+          "TRIMP",
+          "sRPE"
+        ],
+        "status": "charge et RPE historiques incomplets"
+      },
+      {
+        "domain": "Récupération",
+        "metrics": [
+          "VFC",
+          "FC repos",
+          "sommeil",
+          "fatigue"
+        ],
+        "status": "données manuelles/partielles; aucune connexion Garmin"
+      },
+      {
+        "domain": "Prédiction",
+        "metrics": [
+          "chronos estimés",
+          "intervalles d'incertitude"
+        ],
+        "status": "non implémenté"
+      },
+      {
+        "domain": "Fiabilité",
+        "metrics": [
+          "écart prédiction–résultat"
+        ],
+        "status": "non implémenté"
+      }
+    ],
+    "storage_and_architecture": {
+      "desired": [
+        "archives FIT d'origine",
+        "mesures seconde par seconde",
+        "tours/laps",
+        "résultats calculés",
+        "versions des modèles",
+        "exports CSV/Excel/FIT"
+      ],
+      "current": "GitHub Pages statique public; historique fourni publié dans le dépôt; nouveaux imports gardés dans IndexedDB du navigateur.",
+      "not_connected": [
+        "Supabase",
+        "authentification applicative",
+        "base distante",
+        "Garmin Connect",
+        "Strava",
+        "accès direct de ChatGPT aux données"
+      ],
+      "note": "La publication publique GitHub Pages n'est pas une authentification privée et ne synchronise pas les imports locaux."
+    },
+    "roadmap": [
+      {
+        "phase": 1,
+        "name": "Fondation scientifique",
+        "intent": "Vérification des 24 fichiers, extraction, contrôle qualité et base centralisée.",
+        "status": "24 archives déposées et indexées; la revue scientifique exhaustive reste à faire."
+      },
+      {
+        "phase": 2,
+        "name": "Application",
+        "intent": "Dashboard, calendrier, historique, import, authentification et sauvegarde.",
+        "status": "Dashboard, calendrier, historique et stockage local présents; authentification et sauvegarde distante absentes."
+      },
+      {
+        "phase": 3,
+        "name": "Modélisation",
+        "intent": "Équations individuelles, estimation des paramètres et validation statistique.",
+        "status": "à faire."
+      },
+      {
+        "phase": 4,
+        "name": "Coaching prédictif",
+        "intent": "Attendus par répétition, comparaison automatique et adaptation.",
+        "status": "à faire."
+      },
+      {
+        "phase": 5,
+        "name": "Automatisation",
+        "intent": "Import simplifié, rapports périodiques et synchronisations lorsque les accès le permettent.",
+        "status": "à faire; synchronisation Garmin non vérifiée."
+      }
+    ],
+    "reporting_cadence": [
+      {
+        "frequency": "Chaque matin",
+        "work": "Bilan de récupération et consultation du programme."
+      },
+      {
+        "frequency": "Avant séance clé",
+        "work": "Prescription détaillée et attendus chiffrés."
+      },
+      {
+        "frequency": "Après chaque séance",
+        "work": "Import FIT, ressenti et débriefing."
+      },
+      {
+        "frequency": "Chaque dimanche",
+        "work": "Bilan hebdomadaire et préparation de la semaine suivante."
+      },
+      {
+        "frequency": "Chaque mois",
+        "work": "Rapport de progression et précision des prédictions."
+      },
+      {
+        "frequency": "Avant/après course",
+        "work": "Prévision, stratégie, nutrition et analyse de course."
+      }
+    ]
+  }
+}
