@@ -338,12 +338,12 @@
       {
         "name": "Data Center",
         "purpose": "Données brutes, mesures calculées, fichiers FIT et exports.",
-        "status": "archives téléchargeables et export local; centre de données complet à construire"
+        "status": "Inventaire détaillé et 24 liens vers les ZIP/FIT fournis; export JSON local; nouveaux imports non synchronisés."
       },
       {
         "name": "Athlete Profile",
         "purpose": "Profil physiologique, records, matériel, poids et historique sportif.",
-        "status": "profil sportif partiel dans le JSON; page de profil complète à construire"
+        "status": "Profil transmis affiché dans l'application; activités et horaires qui n'ont pas été fournis restent absents."
       }
     ],
     "coaching_cycle": [
