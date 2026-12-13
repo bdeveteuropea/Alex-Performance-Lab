@@ -155,7 +155,8 @@
         "event": "Semi-marathon de Porto",
         "result": null,
         "official_result": "non communiqué",
-        "hr_excluded": true
+        "hr_excluded": true,
+        "fit_result": "1:22:50.5 dans le FIT (résultat officiel non communiqué)"
       }
     ],
     "targets": [
@@ -462,16 +463,22 @@
         "tours/laps",
         "résultats calculés",
         "versions des modèles",
-        "exports CSV/Excel/FIT"
+        "exports CSV/Excel/FIT",
+        "application web responsive installable sur iPhone/iPad/ordinateur",
+        "moteur de calcul Python",
+        "base distante Supabase avec authentification",
+        "liaison de consultation et mise à jour des données par le coaching IA"
       ],
-      "current": "GitHub Pages statique public; historique fourni publié dans le dépôt; nouveaux imports gardés dans IndexedDB du navigateur.",
+      "current": "GitHub Pages statique public; historique fourni publié dans le dépôt; nouveaux imports gardés dans IndexedDB du navigateur. Seul l'export JSON local est actuellement disponible.",
       "not_connected": [
         "Supabase",
         "authentification applicative",
         "base distante",
         "Garmin Connect",
         "Strava",
-        "accès direct de ChatGPT aux données"
+        "accès direct de ChatGPT aux données",
+        "exports CSV/Excel/FIT",
+        "application installable PWA"
       ],
       "note": "La publication publique GitHub Pages n'est pas une authentification privée et ne synchronise pas les imports locaux."
     },
@@ -531,7 +538,144 @@
       {
         "frequency": "Avant/après course",
         "work": "Prévision, stratégie, nutrition et analyse de course."
+      },
+      {
+        "frequency": "Fenêtres d'analyse",
+        "work": "Comparaison sur 7 jours, 30 jours, 90 jours, 6 mois ou toute la saison."
       }
     ]
+  },
+  "conversation_details": {
+    "direction_artistique": "Noir et anthracite, blanc, bleu électrique, graphiques épurés, typographie sportive et chiffres lisibles; apparence responsive et installable sur iPhone, iPad et ordinateur.",
+    "analysis_windows": [
+      "7 jours",
+      "30 jours",
+      "90 jours",
+      "6 mois",
+      "toute la saison"
+    ],
+    "proposed_data_pipeline": [
+      "Garmin Connect comme source originale",
+      "Import manuel FIT/ZIP",
+      "Base de données avec archives, mesures et séances",
+      "Modèles scientifiques en Python",
+      "Coaching IA pour interpréter les résultats",
+      "Application Alex Performance Lab synchronisée"
+    ],
+    "technical_options": [
+      {
+        "solution": "Excel / Google Sheets",
+        "simplicity": "Très bonne",
+        "customization": "Moyenne",
+        "science": "Bonne"
+      },
+      {
+        "solution": "Notion",
+        "simplicity": "Très bonne",
+        "customization": "Bonne",
+        "science": "Limitée"
+      },
+      {
+        "solution": "TrainingPeaks",
+        "simplicity": "Bonne",
+        "customization": "Limitée",
+        "science": "Très bonne"
+      },
+      {
+        "solution": "Intervals.icu",
+        "simplicity": "Bonne",
+        "customization": "Bonne",
+        "science": "Très bonne"
+      },
+      {
+        "solution": "Application web sur mesure",
+        "simplicity": "Mise en place plus longue",
+        "customization": "Totale",
+        "science": "Excellente",
+        "selected": true
+      }
+    ],
+    "visual_inspirations": [
+      {
+        "name": "Fitly",
+        "purpose": "Analyses d'endurance et graphiques scientifiques"
+      },
+      {
+        "name": "Resiliento",
+        "purpose": "Organisation et planification de l'entraînement"
+      },
+      {
+        "name": "mymonX",
+        "purpose": "Consultation mobile"
+      },
+      {
+        "name": "The Running Algorithm",
+        "purpose": "Analyse détaillée des séances"
+      }
+    ],
+    "chart_mockups": [
+      {
+        "name": "Évolution du semi-marathon",
+        "status": "exemple graphique initial",
+        "points": [
+          {
+            "date": "2025-04",
+            "minutes": 89.9,
+            "label": "chrono officiel"
+          },
+          {
+            "date": "2026-04",
+            "minutes": 80.5,
+            "label": "chrono officiel"
+          },
+          {
+            "date": "2027-04",
+            "minutes": 75,
+            "label": "objectif"
+          }
+        ]
+      },
+      {
+        "name": "Vitesse–fréquence cardiaque",
+        "status": "premiers points historiques issus des résumés; efforts continus et fractionnés à modéliser séparément",
+        "points": [
+          {
+            "speed_kmh": 10.64,
+            "avg_hr": 138
+          },
+          {
+            "speed_kmh": 11.01,
+            "avg_hr": 147
+          },
+          {
+            "speed_kmh": 11.32,
+            "avg_hr": 138
+          },
+          {
+            "speed_kmh": 13.38,
+            "avg_hr": 152
+          },
+          {
+            "speed_kmh": 16.91,
+            "avg_hr": 179.5
+          },
+          {
+            "speed_kmh": 18.35,
+            "avg_hr": 179.1
+          },
+          {
+            "speed_kmh": 18.92,
+            "avg_hr": 179
+          }
+        ]
+      }
+    ],
+    "illustrative_feedback_form": {
+      "rpe": 5,
+      "muscle_fatigue": 3,
+      "pain": 0,
+      "reserve": "Une répétition supplémentaire possible",
+      "status": "exemple d'interface, pas une déclaration réelle d'Alex"
+    }
   }
 }
