@@ -12,7 +12,7 @@ Les fréquences cardiaques du semi de Madrid 2026, du Trail de la Calme 2026 et 
 
 ## Application
 
-Le site publie un tableau de bord, un calendrier de séances manuel, l'historique, des analyses simples, les objectifs, des check-ins de récupération, le profil athlète et le centre de données. Le dossier de projet expose également toutes les fonctions prévues et leur état réel.
+Le site publie un tableau de bord, un calendrier de séances manuel, l'historique, des analyses simples, les objectifs, des check-ins de récupération, le profil athlète et un centre de données avec les 24 liens vers les archives FIT originales. Le dossier de projet expose les fonctions prévues, les détails de la maquette, les options comparées et leur état réel. Les exemples sont clairement signalés comme fictifs.
 
 Les imports FIT/ZIP ajoutés ensuite sont traités dans le navigateur et stockés dans IndexedDB sur cet appareil. Ils ne sont pas envoyés au dépôt ni synchronisés entre appareils. Il n'y a pas de connexion Garmin Connect ou Strava, de base distante, d'authentification applicative, de modèles physiologiques calibrés, ni de prédiction de performance validée. Les valeurs d'exemple affichées comme maquette ne sont pas des prescriptions.
 
