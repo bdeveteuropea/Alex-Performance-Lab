@@ -1,23 +1,25 @@
 # Alex Performance Lab
 
-Application web de suivi running et trail, pensée pour un usage individuel et local.
+Static training dashboard for running and trail.
 
-## Ouvrir
+## Public activity dataset
 
-Ouvre \`index.html\` dans un navigateur moderne, ou active GitHub Pages dans les paramètres du dépôt pour publier l’interface.
+At the athlete's explicit request, this public repository contains 24 original Garmin activity ZIP archives in \`data/raw/\`, a derived activity and lap index in \`data/athlete.json\`, personal race results, goals, training summaries, and sport-related profile notes. The archives include original FIT files and their GPS/time-series data.
 
-## Fonctionnalités
+Heart rate is excluded from the public summaries and dashboard calculations for the Madrid 2026 half marathon, Porto 2026 half marathon, and Trail de la Calme 2026 because those recordings were made without the chest strap and were declared unreliable. Raw original archives are retained as requested.
 
-- Tableau de bord hebdomadaire et volume sur huit semaines.
-- Calendrier mensuel, séances planifiées, marqueur réalisé et débrief (RPE, fatigue, douleur, réserve).
-- Import Garmin \`.FIT\` et archives \`.ZIP\` contenant un ou plusieurs FIT.
-- Synthèse des champs FIT courants : distance, durée, allure, fréquence cardiaque, dénivelé et nombre de points d’enregistrement.
-- Objectifs de course, repères personnels, check-ins de récupération et export JSON.
-- Stockage des FIT d’origine et des résumés dans le navigateur avec IndexedDB.
+## App features
 
-## Confidentialité et limites
+- Dashboard totals, weekly volume and the activity timeline.
+- Monthly calendar, manual session planning, and post-session notes.
+- FIT/ZIP import in the browser for future activities.
+- Personal bests, race history, target races, and recovery check-ins.
+- Local IndexedDB storage for new uploads and settings.
 
-L’application analyse les fichiers dans le navigateur. Les fichiers d’origine, les résumés et les réglages sont conservés localement sur l’appareil utilisé. Ils ne sont jamais téléversés dans GitHub par l’application. Les données ne sont pas synchronisées entre appareils et peuvent être effacées par le navigateur. Il n’y a pas de connexion à Garmin Connect ou Strava.
+## Deployment
 
-Les champs cardiaques présents dans un fichier sont affichés, mais seules les données cardiaques jugées fiables doivent servir aux zones ou aux modèles. L’import interprète les champs FIT standards les plus courants ; certains champs propres à un fabricant peuvent ne pas être reconnus.
+The \`main\` branch is deployed to GitHub Pages through \`.github/workflows/pages.yml\`. Repository Pages source must be set to **GitHub Actions** in Settings → Pages.
 
+## Data handling
+
+The historical dataset and original activity archives are public in this repository. New files imported through the site stay in the local browser database and are not uploaded to GitHub. There is no Garmin Connect or Strava account connection.
