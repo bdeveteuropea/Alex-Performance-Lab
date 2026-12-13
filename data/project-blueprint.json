@@ -102,14 +102,19 @@
       "usual_smoothie": "Lait entier, banane, avoine, lait en poudre, miel, cacao, whey et créatine."
     },
     "routines_and_targets": {
-      "usual_breakfast": "Lait et céréales, pain au chocolat tartiné de Nutella (une portion habituelle par jour, selon le suivi partagé).",
+      "usual_breakfast": "Lait et céréales, petit pain avec Nutella (une portion habituelle par jour, selon le suivi partagé).",
       "training_ambitions": [
         "10 km en moins de 32 min",
         "semi-marathon en moins de 1 h 10",
         "gagner un trail",
         "terminer un ultra-trail"
       ]
-    }
+    },
+    "weight_history_kg": [
+      48,
+      49.3,
+      50
+    ]
   },
   "performance_history": {
     "personal_bests": [
